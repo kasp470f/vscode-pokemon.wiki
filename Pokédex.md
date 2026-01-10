@@ -206,7 +206,7 @@ Here you can see all the available Pokémon for the extension.
 | Murkrow        |   ✅    |   ✅    |            |                      |
 | Slowking       |   ✅    |   ✅    |            |                      |
 | Misdreavus     |   ✅    |   ✅    |            |                      |
-| Unown          |   ✅    |   ✅    |            |                      |
+| Unown          |   ✅    |   ✅    | All forms of the alphabet            |                      |
 | Wobbuffet      |   ✅    |   ✅    |            |                      |
 | Girafarig      |   ✅    |   ✅    |            |                      |
 | Pineco         |   ✅    |   ✅    |            |                      |
@@ -395,7 +395,7 @@ Here you can see all the available Pokémon for the extension.
 | Groudon        |   ✅    |   ✅    |            |                      |
 | Rayquaza       |   ✅    |   ✅    |            |                      |
 | Jirachi        |   ✅    |   ✅    |            |                      |
-| Deoxys         |   ✅    |   ✅    |            |                      |
+| Deoxys         |   ✅    |   ✅    |  All forms          |                      |
 
 ## Generation 4
 | Name | Idle | Walk | Forms | Notes |
