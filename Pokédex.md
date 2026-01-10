@@ -28,18 +28,18 @@ Here you can see all the available Pokémon for the extension.
 | Rampardos | ✅ | ✅ |  |  |
 | Shieldon | ✅ | ✅ |  |  |
 | Bastiodon | ✅ | ✅ |  |  |
-| Burmy | ✅ | ✅ |  |  |
-| Wormadam | ✅ | ✅ |  |  |
+| Burmy | ✅ | ✅ | Plant, Sandy and Trash |  |
+| Wormadam | ✅ | ✅ | Plant, Sandy and Trash |  |
 | Mothim | ✅ | ✅ |  |  |
-| Combee | ✅ | ✅ |  |  |
+| Combee | ✅ | ✅ | Male and Female |  |
 | Vespiquen | ✅ | ✅ |  |  |
 | Pachirisu | ✅ | ✅ |  |  |
 | Buizel | ✅ | ✅ |  |  |
 | Floatzel | ✅ | ✅ |  |  |
 | Cherubi | ✅ | ✅ |  |  |
 | Cherrim | ✅ | ✅ |  |  |
-| Shellos | ✅ | ✅ |  |  |
-| Gastrodon | ✅ | ✅ |  |  |
+| Shellos | ✅ | ✅ | West and East |  |
+| Gastrodon | ✅ | ✅ | West and East |  |
 | Ambipom | ✅ | ✅ |  |  |
 | Drifloon | ✅ | ✅ |  |  |
 | Drifblim | ✅ | ✅ |  |  |
@@ -65,8 +65,8 @@ Here you can see all the available Pokémon for the extension.
 | Munchlax | ✅ | ✅ |  |  |
 | Riolu | ✅ | ✅ |  |  |
 | Lucario | ✅ | ✅ |  |  |
-| Hippopotas | ✅ | ✅ |  |  |
-| Hippowdon | ✅ | ✅ |  |  |
+| Hippopotas | ✅ | ✅ | Male and Female |  |
+| Hippowdon | ✅ | ✅ | Male and Female |  |
 | Skorupi | ✅ | ✅ |  |  |
 | Drapion | ✅ | ✅ |  |  |
 | Croagunk | ✅ | ✅ |  |  |
@@ -95,7 +95,7 @@ Here you can see all the available Pokémon for the extension.
 | Probopass | ✅ | ✅ |  |  |
 | Dusknoir | ✅ | ✅ |  |  |
 | Froslass | ✅ | ✅ |  |  |
-| Rotom | ✅ | ✅ |  |  |
+| Rotom | ✅ | ✅ | Heat, Wash, Frost, Mow and Fan |  |
 | Uxie | ✅ | ✅ |  |  |
 | Mesprit | ✅ | ✅ |  |  |
 | Azelf | ✅ | ✅ |  |  |
@@ -103,10 +103,10 @@ Here you can see all the available Pokémon for the extension.
 | Palkia | ✅ | ✅ |  |  |
 | Heatran | ✅ | ✅ |  |  |
 | Regigigas | ✅ | ✅ |  |  |
-| Giratina | ✅ | ✅ |  |  |
+| Giratina | ✅ | ✅ | Altered and Origin |  |
 | Cresselia | ✅ | ✅ |  |  |
 | Phione | ✅ | ✅ |  |  |
 | Manaphy | ✅ | ✅ |  |  |
 | Darkrai | ✅ | ✅ |  |  |
-| Shaymin | ✅ | ✅ |  |  |
-| Arceus | ✅ | ✅ |  |  |
+| Shaymin | ✅ | ✅ | Land and Sky |  |
+| Arceus | ✅ | ✅ | All plates (except Fairy) |  |
