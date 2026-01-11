@@ -1,1 +1,5 @@
-Welcome to the vscode-pokemon wiki!
+Here is a list of all available Pokémon sorted by Generation:
+* [Generation 1](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-1)
+* [Generation 2](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-2)
+* [Generation 3](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-3)
+* [Generation 4](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-4)
