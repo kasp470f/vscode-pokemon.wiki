@@ -1,5 +1,5 @@
 ### Pokédex
-* [Generation 1](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-1)
-* [Generation 2](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-2)
-* [Generation 3](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-3)
-* [Generation 4](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-4)
+- [Generation 1](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-1)
+- [Generation 2](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-2)
+- [Generation 3](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-3)
+- [Generation 4](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-4)
