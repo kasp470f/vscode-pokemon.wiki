@@ -1,5 +1,4 @@
-### Pokédex
-***
+## Pokédex
 
 * [Generation 1](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-1)
 * [Generation 2](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-2)
