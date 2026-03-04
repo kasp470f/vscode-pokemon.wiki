@@ -2,7 +2,7 @@
 |------------|------|:----:|:----:|:-----:|-------|-------|
 | `chikorita` | Chikorita | ✅ | ✅ | ✅ | | |
 | `bayleef` | Bayleef | ✅ | ✅ | ✅ | | |
-| `meganium` | Meganium | ✅ | ✅ | ✅ | Female form (`meganium_female`) | |
+| `meganium`<br>`meganium_female` | Meganium | ✅ | ✅ | ✅ | Male and Female | |
 | `cyndaquil` | Cyndaquil | ✅ | ✅ | ✅ | | |
 | `quilava` | Quilava | ✅ | ✅ | ✅ | | |
 | `typhlosion` | Typhlosion | ✅ | ✅ | ✅ | | |
@@ -49,8 +49,8 @@
 | `murkrow` | Murkrow | ✅ | ✅ | ✅ | | |
 | `slowking` | Slowking | ✅ | ✅ | ✅ | | |
 | `misdreavus` | Misdreavus | ✅ | ✅ | ✅ | | |
-| `unown_a` | Unown | ✅ | ✅ | ✅ | All alphabet forms | |
-| `wobbuffet_male` | Wobbuffet | ✅ | ✅ | ✅ | Female form (`wobbuffet_female`) | |
+| `unown_a`<br>`unown_b`<br>`unown_c`<br>`unown_d`<br>`unown_e`<br>`unown_f`<br>`unown_g`<br>`unown_h`<br>`unown_i`<br>`unown_j`<br>`unown_k`<br>`unown_l`<br>`unown_m`<br>`unown_n`<br>`unown_o`<br>`unown_p`<br>`unown_q`<br>`unown_r`<br>`unown_s`<br>`unown_t`<br>`unown_u`<br>`unown_v`<br>`unown_w`<br>`unown_x`<br>`unown_y`<br>`unown_z`<br>`unown_exclamation`<br>`unown_question` | Unown | ✅ | ✅ | ✅ | All alphabet forms | |
+| `wobbuffet_male`<br>`wobbuffet_female` | Wobbuffet | ✅ | ✅ | ✅ | Male and Female | |
 | `girafarig` | Girafarig | ✅ | ✅ | ✅ | | |
 | `pineco` | Pineco | ✅ | ✅ | ✅ | | |
 | `forretress` | Forretress | ✅ | ✅ | ✅ | | |
@@ -62,7 +62,7 @@
 | `qwilfish` | Qwilfish | ✅ | ✅ | ✅ | | |
 | `scizor` | Scizor | ✅ | ✅ | ✅ | | |
 | `shuckle` | Shuckle | ✅ | ✅ | ✅ | | |
-| `heracross_male` | Heracross | ✅ | ✅ | ✅ | Female form (`heracross_female`) | |
+| `heracross_male`<br>`heracross_female` | Heracross | ✅ | ✅ | ✅ | Male and Female | |
 | `sneasel` | Sneasel | ✅ | ✅ | ✅ | | |
 | `teddiursa` | Teddiursa | ✅ | ✅ | ✅ | | |
 | `ursaring` | Ursaring | ✅ | ✅ | ✅ | | |
