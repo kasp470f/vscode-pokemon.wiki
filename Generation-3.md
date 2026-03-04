@@ -134,4 +134,4 @@
 | `groudon` | Groudon | ✅ | ✅ | ✅ | | |
 | `rayquaza` | Rayquaza | ✅ | ✅ | ✅ | | |
 | `jirachi` | Jirachi | ✅ | ✅ | ✅ | | |
-| `deoxys` | Deoxys | ✅ | ✅ | ✅ | Attack form (`deoxys_attack`)<br>Defense form (`deoxys_defense`)<br>Speedform (`deoxys_speed`)| |
+| `deoxys`<br>`deoxys_attack`<br>`deoxys_defense`<br>`deoxys_speed` | Deoxys | ✅ | ✅ | ✅ | Attack, Defense, Speed forms |
