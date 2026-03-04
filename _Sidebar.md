@@ -1,3 +1,7 @@
+## Settings
+* [Default Pokémon](https://github.com/kasp470f/vscode-pokemon/wiki/Default-Pokémon)
+
+
 ## Pokédex
 
 * [Generation 1](https://github.com/kasp470f/vscode-pokemon/wiki/Generation-1)
