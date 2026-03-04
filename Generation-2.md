@@ -1,102 +1,102 @@
-| Name           |  Idle  |  Walk  | Forms      | Notes                |
-|----------------|--------|--------|------------|----------------------|
-| Chikorita      |   ✅    |   ✅    |            |                      |
-| Bayleef        |   ✅    |   ✅    |            |                      |
-| Meganium       |   ✅    |   ✅    |            |                      |
-| Cyndaquil      |   ✅    |   ✅    |            |                      |
-| Quilava        |   ✅    |   ✅    |            |                      |
-| Typhlosion     |   ✅    |   ✅    |            |                      |
-| Totodile       |   ✅    |   ✅    |            |                      |
-| Croconaw       |   ✅    |   ✅    |            |                      |
-| Feraligatr     |   ✅    |   ✅    |            |                      |
-| Sentret        |   ✅    |   ✅    |            |                      |
-| Furret         |   ✅    |   ✅    |            |                      |
-| Hoothoot       |   ✅    |   ✅    |            |                      |
-| Noctowl        |   ✅    |   ✅    |            |                      |
-| Ledyba         |   ✅    |   ✅    |            |                      |
-| Ledian         |   ✅    |   ✅    |            |                      |
-| Spinarak       |   ✅    |   ✅    |            |                      |
-| Ariados        |   ✅    |   ✅    |            |                      |
-| Crobat         |   ✅    |   ✅    |            |                      |
-| Chinchou       |   ✅    |   ✅    |            |                      |
-| Lanturn        |   ✅    |   ✅    |            |                      |
-| Pichu          |   ✅    |   ✅    |            |                      |
-| Cleffa         |   ✅    |   ✅    |            |                      |
-| Igglybuff      |   ✅    |   ✅    |            |                      |
-| Togepi         |   ✅    |   ✅    |            |                      |
-| Togetic        |   ✅    |   ✅    |            |                      |
-| Natu           |   ✅    |   ✅    |            |                      |
-| Xatu           |   ✅    |   ✅    |            |                      |
-| Mareep         |   ✅    |   ✅    |            |                      |
-| Flaaffy        |   ✅    |   ✅    |            |                      |
-| Ampharos       |   ✅    |   ✅    |            |                      |
-| Bellossom      |   ✅    |   ✅    |            |                      |
-| Marill         |   ✅    |   ✅    |            |                      |
-| Azumarill      |   ✅    |   ✅    |            |                      |
-| Sudowoodo      |   ✅    |   ✅    |            |                      |
-| Politoed       |   ✅    |   ✅    |            |                      |
-| Hoppip         |   ✅    |   ✅    |            |                      |
-| Skiploom       |   ✅    |   ✅    |            |                      |
-| Jumpluff       |   ✅    |   ✅    |            |                      |
-| Aipom          |   ✅    |   ✅    |            |                      |
-| Sunkern        |   ✅    |   ✅    |            |                      |
-| Sunflora       |   ✅    |   ✅    |            |                      |
-| Yanma          |   ✅    |   ✅    |            |                      |
-| Wooper         |   ✅    |   ✅    |            |                      |
-| Quagsire       |   ✅    |   ✅    |            |                      |
-| Espeon         |   ✅    |   ✅    |            |                      |
-| Umbreon        |   ✅    |   ✅    |            |                      |
-| Murkrow        |   ✅    |   ✅    |            |                      |
-| Slowking       |   ✅    |   ✅    |            |                      |
-| Misdreavus     |   ✅    |   ✅    |            |                      |
-| Unown          |   ✅    |   ✅    | All forms of the alphabet            |                      |
-| Wobbuffet      |   ✅    |   ✅    |            |                      |
-| Girafarig      |   ✅    |   ✅    |            |                      |
-| Pineco         |   ✅    |   ✅    |            |                      |
-| Forretress     |   ✅    |   ✅    |            |                      |
-| Dunsparce      |   ✅    |   ✅    |            |                      |
-| Gligar         |   ✅    |   ✅    |            |                      |
-| Steelix        |   ✅    |   ✅    |            |                      |
-| Snubbull       |   ✅    |   ✅    |            |                      |
-| Granbull       |   ✅    |   ✅    |            |                      |
-| Qwilfish       |   ✅    |   ✅    |            |                      |
-| Scizor         |   ✅    |   ✅    |            |                      |
-| Shuckle        |   ✅    |   ✅    |            |                      |
-| Heracross      |   ✅    |   ✅    |            |                      |
-| Sneasel        |   ✅    |   ✅    |            |                      |
-| Teddiursa      |   ✅    |   ✅    |            |                      |
-| Ursaring       |   ✅    |   ✅    |            |                      |
-| Slugma         |   ✅    |   ✅    |            |                      |
-| Magcargo       |   ✅    |   ✅    |            |                      |
-| Swinub         |   ✅    |   ✅    |            |                      |
-| Piloswine      |   ✅    |   ✅    |            |                      |
-| Corsola        |   ✅    |   ✅    |            |                      |
-| Remoraid       |   ✅    |   ✅    |            |                      |
-| Octillery      |   ✅    |   ✅    |            |                      |
-| Delibird       |   ✅    |   ✅    |            |                      |
-| Mantine        |   ✅    |   ✅    |            |                      |
-| Skarmory       |   ✅    |   ✅    |            |                      |
-| Houndour       |   ✅    |   ✅    |            |                      |
-| Houndoom       |   ✅    |   ✅    |            |                      |
-| Kingdra        |   ✅    |   ✅    |            |                      |
-| Phanpy         |   ✅    |   ✅    |            |                      |
-| Donphan        |   ✅    |   ✅    |            |                      |
-| Porygon2       |   ✅    |   ✅    |            |                      |
-| Stantler       |   ✅    |   ✅    |            |                      |
-| Smeargle       |   ✅    |   ✅    |            |                      |
-| Tyrogue        |   ✅    |   ✅    |            |                      |
-| Hitmontop      |   ✅    |   ✅    |            |                      |
-| Smoochum       |   ✅    |   ✅    |            |                      |
-| Elekid         |   ✅    |   ✅    |            |                      |
-| Magby          |   ✅    |   ✅    |            |                      |
-| Miltank        |   ✅    |   ✅    |            |                      |
-| Blissey        |   ✅    |   ✅    |            |                      |
-| Raikou         |   ✅    |   ✅    |            |                      |
-| Entei          |   ✅    |   ✅    |            |                      |
-| Suicune        |   ✅    |   ✅    |            |                      |
-| Larvitar       |   ✅    |   ✅    |            |                      |
-| Pupitar        |   ✅    |   ✅    |            |                      |
-| Tyranitar      |   ✅    |   ✅    |            |                      |
-| Lugia          |   ✅    |   ✅    |            |                      |
-| Ho-Oh          |   ✅    |   ✅    |            |                      |
-| Celebi         |   ✅    |   ✅    |            |                      |
+| Pokémon Id   | Name        | Idle | Walk | Shiny | Forms | Notes |
+|--------------|------------|:----:|:----:|:----:|-----|-----|
+| `chikorita`  | Chikorita  | ✅ | ✅ | ✅ |  |  |
+| `bayleef`    | Bayleef    | ✅ | ✅ | ✅ |  |  |
+| `meganium`   | Meganium   | ✅ | ✅ | ✅ |  |  |
+| `cyndaquil`  | Cyndaquil  | ✅ | ✅ | ✅ |  |  |
+| `quilava`    | Quilava    | ✅ | ✅ | ✅ |  |  |
+| `typhlosion` | Typhlosion | ✅ | ✅ | ✅ |  |  |
+| `totodile`   | Totodile   | ✅ | ✅ | ✅ |  |  |
+| `croconaw`   | Croconaw   | ✅ | ✅ | ✅ |  |  |
+| `feraligatr` | Feraligatr | ✅ | ✅ | ✅ |  |  |
+| `sentret`    | Sentret    | ✅ | ✅ | ✅ |  |  |
+| `furret`     | Furret     | ✅ | ✅ | ✅ |  |  |
+| `hoothoot`   | Hoothoot   | ✅ | ✅ | ✅ |  |  |
+| `noctowl`    | Noctowl    | ✅ | ✅ | ✅ |  |  |
+| `ledyba`     | Ledyba     | ✅ | ✅ | ✅ |  |  |
+| `ledian`     | Ledian     | ✅ | ✅ | ✅ |  |  |
+| `spinarak`   | Spinarak   | ✅ | ✅ | ✅ |  |  |
+| `ariados`    | Ariados    | ✅ | ✅ | ✅ |  |  |
+| `crobat`     | Crobat     | ✅ | ✅ | ✅ |  |  |
+| `chinchou`   | Chinchou   | ✅ | ✅ | ✅ |  |  |
+| `lanturn`    | Lanturn    | ✅ | ✅ | ✅ |  |  |
+| `pichu`      | Pichu      | ✅ | ✅ | ✅ |  |  |
+| `cleffa`     | Cleffa     | ✅ | ✅ | ✅ |  |  |
+| `igglybuff`  | Igglybuff  | ✅ | ✅ | ✅ |  |  |
+| `togepi`     | Togepi     | ✅ | ✅ | ✅ |  |  |
+| `togetic`    | Togetic    | ✅ | ✅ | ✅ |  |  |
+| `natu`       | Natu       | ✅ | ✅ | ✅ |  |  |
+| `xatu`       | Xatu       | ✅ | ✅ | ✅ |  |  |
+| `mareep`     | Mareep     | ✅ | ✅ | ✅ |  |  |
+| `flaaffy`    | Flaaffy    | ✅ | ✅ | ✅ |  |  |
+| `ampharos`   | Ampharos   | ✅ | ✅ | ✅ |  |  |
+| `bellossom`  | Bellossom  | ✅ | ✅ | ✅ |  |  |
+| `marill`     | Marill     | ✅ | ✅ | ✅ |  |  |
+| `azumarill`  | Azumarill  | ✅ | ✅ | ✅ |  |  |
+| `sudowoodo`  | Sudowoodo  | ✅ | ✅ | ✅ |  |  |
+| `politoed`   | Politoed   | ✅ | ✅ | ✅ |  |  |
+| `hoppip`     | Hoppip     | ✅ | ✅ | ✅ |  |  |
+| `skiploom`   | Skiploom   | ✅ | ✅ | ✅ |  |  |
+| `jumpluff`   | Jumpluff   | ✅ | ✅ | ✅ |  |  |
+| `aipom`      | Aipom      | ✅ | ✅ | ✅ |  |  |
+| `sunkern`    | Sunkern    | ✅ | ✅ | ✅ |  |  |
+| `sunflora`   | Sunflora   | ✅ | ✅ | ✅ |  |  |
+| `yanma`      | Yanma      | ✅ | ✅ | ✅ |  |  |
+| `wooper`     | Wooper     | ✅ | ✅ | ✅ |  |  |
+| `quagsire`   | Quagsire   | ✅ | ✅ | ✅ |  |  |
+| `espeon`     | Espeon     | ✅ | ✅ | ✅ |  |  |
+| `umbreon`    | Umbreon    | ✅ | ✅ | ✅ |  |  |
+| `murkrow`    | Murkrow    | ✅ | ✅ | ✅ |  |  |
+| `slowking`   | Slowking   | ✅ | ✅ | ✅ |  |  |
+| `misdreavus` | Misdreavus | ✅ | ✅ | ✅ |  |  |
+| `unown`      | Unown      | ✅ | ✅ | ✅ | All alphabet forms              |  |
+| `wobbuffet`  | Wobbuffet  | ✅ | ✅ | ✅ |  |  |
+| `girafarig`  | Girafarig  | ✅ | ✅ | ✅ |  |  |
+| `pineco`     | Pineco     | ✅ | ✅ | ✅ |  |  |
+| `forretress` | Forretress | ✅ | ✅ | ✅ |  |  |
+| `dunsparce`  | Dunsparce  | ✅ | ✅ | ✅ |  |  |
+| `gligar`     | Gligar     | ✅ | ✅ | ✅ |  |  |
+| `steelix`    | Steelix    | ✅ | ✅ | ✅ |  |  |
+| `snubbull`   | Snubbull   | ✅ | ✅ | ✅ |  |  |
+| `granbull`   | Granbull   | ✅ | ✅ | ✅ |  |  |
+| `qwilfish`   | Qwilfish   | ✅ | ✅ | ✅ |  |  |
+| `scizor`     | Scizor     | ✅ | ✅ | ✅ |  |  |
+| `shuckle`    | Shuckle    | ✅ | ✅ | ✅ |  |  |
+| `heracross`  | Heracross  | ✅ | ✅ | ✅ |  |  |
+| `sneasel`    | Sneasel    | ✅ | ✅ | ✅ |  |  |
+| `teddiursa`  | Teddiursa  | ✅ | ✅ | ✅ |  |  |
+| `ursaring`   | Ursaring   | ✅ | ✅ | ✅ |  |  |
+| `slugma`     | Slugma     | ✅ | ✅ | ✅ |  |  |
+| `magcargo`   | Magcargo   | ✅ | ✅ | ✅ |  |  |
+| `swinub`     | Swinub     | ✅ | ✅ | ✅ |  |  |
+| `piloswine`  | Piloswine  | ✅ | ✅ | ✅ |  |  |
+| `corsola`    | Corsola    | ✅ | ✅ | ✅ |  |  |
+| `remoraid`   | Remoraid   | ✅ | ✅ | ✅ |  |  |
+| `octillery`  | Octillery  | ✅ | ✅ | ✅ |  |  |
+| `delibird`   | Delibird   | ✅ | ✅ | ✅ |  |  |
+| `mantine`    | Mantine    | ✅ | ✅ | ✅ |  |  |
+| `skarmory`   | Skarmory   | ✅ | ✅ | ✅ |  |  |
+| `houndour`   | Houndour   | ✅ | ✅ | ✅ |  |  |
+| `houndoom`   | Houndoom   | ✅ | ✅ | ✅ |  |  |
+| `kingdra`    | Kingdra    | ✅ | ✅ | ✅ |  |  |
+| `phanpy`     | Phanpy     | ✅ | ✅ | ✅ |  |  |
+| `donphan`    | Donphan    | ✅ | ✅ | ✅ |  |  |
+| `porygon2`   | Porygon2   | ✅ | ✅ | ✅ |  |  |
+| `stantler`   | Stantler   | ✅ | ✅ | ✅ |  |  |
+| `smeargle`   | Smeargle   | ✅ | ✅ | ✅ |  |  |
+| `tyrogue`    | Tyrogue    | ✅ | ✅ | ✅ |  |  |
+| `hitmontop`  | Hitmontop  | ✅ | ✅ | ✅ |  |  |
+| `smoochum`   | Smoochum   | ✅ | ✅ | ✅ |  |  |
+| `elekid`     | Elekid     | ✅ | ✅ | ✅ |  |  |
+| `magby`      | Magby      | ✅ | ✅ | ✅ |  |  |
+| `miltank`    | Miltank    | ✅ | ✅ | ✅ |  |  |
+| `blissey`    | Blissey    | ✅ | ✅ | ✅ |  |  |
+| `raikou`     | Raikou     | ✅ | ✅ | ✅ |  |  |
+| `entei`      | Entei      | ✅ | ✅ | ✅ |  |  |
+| `suicune`    | Suicune    | ✅ | ✅ | ✅ |  |  |
+| `larvitar`   | Larvitar   | ✅ | ✅ | ✅ |  |  |
+| `pupitar`    | Pupitar    | ✅ | ✅ | ✅ |  |  |
+| `tyranitar`  | Tyranitar  | ✅ | ✅ | ✅ |  |  |
+| `lugia`      | Lugia      | ✅ | ✅ | ✅ |  |  |
+| `ho_oh`      | Ho-Oh      | ✅ | ✅ | ✅ |  |  |
+| `celebi`     | Celebi     | ✅ | ✅ | ✅ |  |  |
