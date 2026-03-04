@@ -1,5 +1,5 @@
 | Pokémon Id | Name        | Idle | Walk | Shiny | Forms | Notes |
-|------------|------------|:----:|:----:|:----:|-------|-------|
+|------------|------------|:-----:|:----:|:-----:|-------|-------|
 | `bulbasaur` | Bulbasaur | ✅ | ✅ | ✅ |  |  |
 | `ivysaur` | Ivysaur | ✅ | ✅ | ✅ |  |  |
 | `venusaur` | Venusaur | ✅ | ✅ | ✅ | Female form (`venusaur_female`) |  |
