@@ -1,4 +1,4 @@
-#### Settings
+**Settings**
 * [Default Pokémon](https://github.com/kasp470f/vscode-pokemon/wiki/Default-Pokémon)
 
 
