@@ -1,137 +1,137 @@
-| Name | Idle | Walk | Forms | Notes |
-|------|------|------|-------|-------|
-| Treecko | ✅ | ✅ | | |
-| Grovyle | ✅ | ✅ | | |
-| Sceptile | ✅ | ✅ | | |
-| Torchic | ✅ | ✅ | | |
-| Combusken | ✅ | ✅ | | |
-| Blaziken | ✅ | ✅ | | |
-| Mudkip | ✅ | ✅ | | |
-| Marshtomp | ✅ | ✅ | | |
-| Swampert | ✅ | ✅ | | |
-| Poochyena | ✅ | ✅ | | |
-| Mightyena | ✅ | ✅ | | |
-| Zigzagoon | ✅ | ✅ | | |
-| Linoone | ✅ | ✅ | | |
-| Wurmple | ✅ | ✅ | | |
-| Silcoon | ✅ | ✅ | | |
-| Beautifly | ✅ | ✅ | | |
-| Cascoon | ✅ | ✅ | | |
-| Dustox | ✅ | ✅ | | |
-| Lotad | ✅ | ✅ | | |
-| Lombre | ✅ | ✅ | | |
-| Ludicolo | ✅ | ✅ | | |
-| Seedot | ✅ | ✅ | | |
-| Nuzleaf | ✅ | ✅ | | |
-| Shiftry | ✅ | ✅ | | |
-| Taillow | ✅ | ✅ | | |
-| Swellow | ✅ | ✅ | | |
-| Wingull | ✅ | ✅ | | |
-| Pelipper | ✅ | ✅ | | |
-| Ralts | ✅ | ✅ | | |
-| Kirlia | ✅ | ✅ | | |
-| Gardevoir | ✅ | ✅ | | |
-| Surskit | ✅ | ✅ | | |
-| Masquerain | ✅ | ✅ | | |
-| Shroomish | ✅ | ✅ | | |
-| Breloom | ✅ | ✅ | | |
-| Slakoth | ✅ | ✅ | | |
-| Vigoroth | ✅ | ✅ | | |
-| Slaking | ✅ | ✅ | | |
-| Nincada | ✅ | ✅ | | |
-| Ninjask | ✅ | ✅ | | |
-| Shedinja | ✅ | ✅ | | |
-| Whismur | ✅ | ✅ | | |
-| Loudred | ✅ | ✅ | | |
-| Exploud | ✅ | ✅ | | |
-| Makuhita | ✅ | ✅ | | |
-| Hariyama | ✅ | ✅ | | |
-| Azurill | ✅ | ✅ | | |
-| Nosepass | ✅ | ✅ | | |
-| Skitty | ✅ | ✅ | | |
-| Delcatty | ✅ | ✅ | | |
-| Sableye | ✅ | ✅ | | |
-| Mawile | ✅ | ✅ | | |
-| Aron | ✅ | ✅ | | |
-| Lairon | ✅ | ✅ | | |
-| Aggron | ✅ | ✅ | | |
-| Meditite | ✅ | ✅ | | |
-| Medicham | ✅ | ✅ | | |
-| Electrike | ✅ | ✅ | | |
-| Manectric | ✅ | ✅ | | |
-| Plusle | ✅ | ✅ | | |
-| Minun | ✅ | ✅ | | |
-| Volbeat | ✅ | ✅ | | |
-| Illumise | ✅ | ✅ | | |
-| Roselia | ✅ | ✅ | | |
-| Gulpin | ✅ | ✅ | | |
-| Swalot | ✅ | ✅ | | |
-| Carvanha | ✅ | ✅ | | |
-| Sharpedo | ✅ | ✅ | | |
-| Wailmer | ✅ | ✅ | | |
-| Wailord | ✅ | ✅ | | |
-| Numel | ✅ | ✅ | | |
-| Camerupt | ✅ | ✅ | | |
-| Torkoal | ✅ | ✅ | | |
-| Spoink | ✅ | ✅ | | |
-| Grumpig | ✅ | ✅ | | |
-| Spinda | ✅ | ✅ | | |
-| Trapinch | ✅ | ✅ | | |
-| Vibrava | ✅ | ✅ | | |
-| Flygon | ✅ | ✅ | | |
-| Cacnea | ✅ | ✅ | | |
-| Cacturne | ✅ | ✅ | | |
-| Swablu | ✅ | ✅ | | |
-| Altaria | ✅ | ✅ | | |
-| Zangoose | ✅ | ✅ | | |
-| Seviper | ✅ | ✅ | | |
-| Lunatone | ✅ | ✅ | | |
-| Solrock | ✅ | ✅ | | |
-| Barboach | ✅ | ✅ | | |
-| Whiscash | ✅ | ✅ | | |
-| Corphish | ✅ | ✅ | | |
-| Crawdaunt | ✅ | ✅ | | |
-| Baltoy | ✅ | ✅ | | |
-| Claydol | ✅ | ✅ | | |
-| Lileep | ✅ | ✅ | | |
-| Cradily | ✅ | ✅ | | |
-| Anorith | ✅ | ✅ | | |
-| Armaldo | ✅ | ✅ | | |
-| Feebas | ✅ | ✅ | | |
-| Milotic | ✅ | ✅ | | |
-| Castform | ✅ | ✅ | | |
-| Kecleon | ✅ | ✅ | | |
-| Shuppet | ✅ | ✅ | | |
-| Banette | ✅ | ✅ | | |
-| Duskull | ✅ | ✅ | | |
-| Dusclops | ✅ | ✅ | | |
-| Tropius | ✅ | ✅ | | |
-| Chimecho | ✅ | ✅ | | |
-| Absol | ✅ | ✅ | | |
-| Wynaut | ✅ | ✅ | | |
-| Snorunt | ✅ | ✅ | | |
-| Glalie | ✅ | ✅ | | |
-| Spheal | ✅ | ✅ | | |
-| Sealeo | ✅ | ✅ | | |
-| Walrein | ✅ | ✅ | | |
-| Clamperl | ✅ | ✅ | | |
-| Huntail | ✅ | ✅ | | |
-| Gorebyss | ✅ | ✅ | | |
-| Relicanth | ✅ | ✅ | | |
-| Luvdisc | ✅ | ✅ | | |
-| Bagon | ✅ | ✅ | | |
-| Shelgon | ✅ | ✅ | | |
-| Salamence | ✅ | ✅ | | |
-| Beldum | ✅ | ✅ | | |
-| Metang | ✅ | ✅ | | |
-| Metagross | ✅ | ✅ | | |
-| Regirock | ✅ | ✅ | | |
-| Regice | ✅ | ✅ | | |
-| Registeel | ✅ | ✅ | | |
-| Latias | ✅ | ✅ | | |
-| Latios | ✅ | ✅ | | |
-| Kyogre | ✅ | ✅ | | |
-| Groudon | ✅ | ✅ | | |
-| Rayquaza | ✅ | ✅ | | |
-| Jirachi | ✅ | ✅ | | |
-| Deoxys | ✅ | ✅ | All forms | |
+| Pokémon Id | Name | Idle | Walk | Shiny | Forms | Notes |
+|------------|------|:----:|:----:|:----:|------|------|
+| `treecko` | Treecko | ✅ | ✅ | ✅ | | |
+| `grovyle` | Grovyle | ✅ | ✅ | ✅ | | |
+| `sceptile` | Sceptile | ✅ | ✅ | ✅ | | |
+| `torchic` | Torchic | ✅ | ✅ | ✅ | | |
+| `combusken` | Combusken | ✅ | ✅ | ✅ | | |
+| `blaziken` | Blaziken | ✅ | ✅ | ✅ | | |
+| `mudkip` | Mudkip | ✅ | ✅ | ✅ | | |
+| `marshtomp` | Marshtomp | ✅ | ✅ | ✅ | | |
+| `swampert` | Swampert | ✅ | ✅ | ✅ | | |
+| `poochyena` | Poochyena | ✅ | ✅ | ✅ | | |
+| `mightyena` | Mightyena | ✅ | ✅ | ✅ | | |
+| `zigzagoon` | Zigzagoon | ✅ | ✅ | ✅ | | |
+| `linoone` | Linoone | ✅ | ✅ | ✅ | | |
+| `wurmple` | Wurmple | ✅ | ✅ | ✅ | | |
+| `silcoon` | Silcoon | ✅ | ✅ | ✅ | | |
+| `beautifly` | Beautifly | ✅ | ✅ | ✅ | | |
+| `cascoon` | Cascoon | ✅ | ✅ | ✅ | | |
+| `dustox` | Dustox | ✅ | ✅ | ✅ | | |
+| `lotad` | Lotad | ✅ | ✅ | ✅ | | |
+| `lombre` | Lombre | ✅ | ✅ | ✅ | | |
+| `ludicolo` | Ludicolo | ✅ | ✅ | ✅ | | |
+| `seedot` | Seedot | ✅ | ✅ | ✅ | | |
+| `nuzleaf` | Nuzleaf | ✅ | ✅ | ✅ | | |
+| `shiftry` | Shiftry | ✅ | ✅ | ✅ | | |
+| `taillow` | Taillow | ✅ | ✅ | ✅ | | |
+| `swellow` | Swellow | ✅ | ✅ | ✅ | | |
+| `wingull` | Wingull | ✅ | ✅ | ✅ | | |
+| `pelipper` | Pelipper | ✅ | ✅ | ✅ | | |
+| `ralts` | Ralts | ✅ | ✅ | ✅ | | |
+| `kirlia` | Kirlia | ✅ | ✅ | ✅ | | |
+| `gardevoir` | Gardevoir | ✅ | ✅ | ✅ | | |
+| `surskit` | Surskit | ✅ | ✅ | ✅ | | |
+| `masquerain` | Masquerain | ✅ | ✅ | ✅ | | |
+| `shroomish` | Shroomish | ✅ | ✅ | ✅ | | |
+| `breloom` | Breloom | ✅ | ✅ | ✅ | | |
+| `slakoth` | Slakoth | ✅ | ✅ | ✅ | | |
+| `vigoroth` | Vigoroth | ✅ | ✅ | ✅ | | |
+| `slaking` | Slaking | ✅ | ✅ | ✅ | | |
+| `nincada` | Nincada | ✅ | ✅ | ✅ | | |
+| `ninjask` | Ninjask | ✅ | ✅ | ✅ | | |
+| `shedinja` | Shedinja | ✅ | ✅ | ✅ | | |
+| `whismur` | Whismur | ✅ | ✅ | ✅ | | |
+| `loudred` | Loudred | ✅ | ✅ | ✅ | | |
+| `exploud` | Exploud | ✅ | ✅ | ✅ | | |
+| `makuhita` | Makuhita | ✅ | ✅ | ✅ | | |
+| `hariyama` | Hariyama | ✅ | ✅ | ✅ | | |
+| `azurill` | Azurill | ✅ | ✅ | ✅ | | |
+| `nosepass` | Nosepass | ✅ | ✅ | ✅ | | |
+| `skitty` | Skitty | ✅ | ✅ | ✅ | | |
+| `delcatty` | Delcatty | ✅ | ✅ | ✅ | | |
+| `sableye` | Sableye | ✅ | ✅ | ✅ | | |
+| `mawile` | Mawile | ✅ | ✅ | ✅ | | |
+| `aron` | Aron | ✅ | ✅ | ✅ | | |
+| `lairon` | Lairon | ✅ | ✅ | ✅ | | |
+| `aggron` | Aggron | ✅ | ✅ | ✅ | | |
+| `meditite` | Meditite | ✅ | ✅ | ✅ | | |
+| `medicham` | Medicham | ✅ | ✅ | ✅ | | |
+| `electrike` | Electrike | ✅ | ✅ | ✅ | | |
+| `manectric` | Manectric | ✅ | ✅ | ✅ | | |
+| `plusle` | Plusle | ✅ | ✅ | ✅ | | |
+| `minun` | Minun | ✅ | ✅ | ✅ | | |
+| `volbeat` | Volbeat | ✅ | ✅ | ✅ | | |
+| `illumise` | Illumise | ✅ | ✅ | ✅ | | |
+| `roselia` | Roselia | ✅ | ✅ | ✅ | | |
+| `gulpin` | Gulpin | ✅ | ✅ | ✅ | | |
+| `swalot` | Swalot | ✅ | ✅ | ✅ | | |
+| `carvanha` | Carvanha | ✅ | ✅ | ✅ | | |
+| `sharpedo` | Sharpedo | ✅ | ✅ | ✅ | | |
+| `wailmer` | Wailmer | ✅ | ✅ | ✅ | | |
+| `wailord` | Wailord | ✅ | ✅ | ✅ | | |
+| `numel` | Numel | ✅ | ✅ | ✅ | | |
+| `camerupt` | Camerupt | ✅ | ✅ | ✅ | | |
+| `torkoal` | Torkoal | ✅ | ✅ | ✅ | | |
+| `spoink` | Spoink | ✅ | ✅ | ✅ | | |
+| `grumpig` | Grumpig | ✅ | ✅ | ✅ | | |
+| `spinda` | Spinda | ✅ | ✅ | ✅ | | |
+| `trapinch` | Trapinch | ✅ | ✅ | ✅ | | |
+| `vibrava` | Vibrava | ✅ | ✅ | ✅ | | |
+| `flygon` | Flygon | ✅ | ✅ | ✅ | | |
+| `cacnea` | Cacnea | ✅ | ✅ | ✅ | | |
+| `cacturne` | Cacturne | ✅ | ✅ | ✅ | | |
+| `swablu` | Swablu | ✅ | ✅ | ✅ | | |
+| `altaria` | Altaria | ✅ | ✅ | ✅ | | |
+| `zangoose` | Zangoose | ✅ | ✅ | ✅ | | |
+| `seviper` | Seviper | ✅ | ✅ | ✅ | | |
+| `lunatone` | Lunatone | ✅ | ✅ | ✅ | | |
+| `solrock` | Solrock | ✅ | ✅ | ✅ | | |
+| `barboach` | Barboach | ✅ | ✅ | ✅ | | |
+| `whiscash` | Whiscash | ✅ | ✅ | ✅ | | |
+| `corphish` | Corphish | ✅ | ✅ | ✅ | | |
+| `crawdaunt` | Crawdaunt | ✅ | ✅ | ✅ | | |
+| `baltoy` | Baltoy | ✅ | ✅ | ✅ | | |
+| `claydol` | Claydol | ✅ | ✅ | ✅ | | |
+| `lileep` | Lileep | ✅ | ✅ | ✅ | | |
+| `cradily` | Cradily | ✅ | ✅ | ✅ | | |
+| `anorith` | Anorith | ✅ | ✅ | ✅ | | |
+| `armaldo` | Armaldo | ✅ | ✅ | ✅ | | |
+| `feebas` | Feebas | ✅ | ✅ | ✅ | | |
+| `milotic` | Milotic | ✅ | ✅ | ✅ | | |
+| `castform` | Castform | ✅ | ✅ | ✅ | | |
+| `kecleon` | Kecleon | ✅ | ✅ | ✅ | | |
+| `shuppet` | Shuppet | ✅ | ✅ | ✅ | | |
+| `banette` | Banette | ✅ | ✅ | ✅ | | |
+| `duskull` | Duskull | ✅ | ✅ | ✅ | | |
+| `dusclops` | Dusclops | ✅ | ✅ | ✅ | | |
+| `tropius` | Tropius | ✅ | ✅ | ✅ | | |
+| `chimecho` | Chimecho | ✅ | ✅ | ✅ | | |
+| `absol` | Absol | ✅ | ✅ | ✅ | | |
+| `wynaut` | Wynaut | ✅ | ✅ | ✅ | | |
+| `snorunt` | Snorunt | ✅ | ✅ | ✅ | | |
+| `glalie` | Glalie | ✅ | ✅ | ✅ | | |
+| `spheal` | Spheal | ✅ | ✅ | ✅ | | |
+| `sealeo` | Sealeo | ✅ | ✅ | ✅ | | |
+| `walrein` | Walrein | ✅ | ✅ | ✅ | | |
+| `clamperl` | Clamperl | ✅ | ✅ | ✅ | | |
+| `huntail` | Huntail | ✅ | ✅ | ✅ | | |
+| `gorebyss` | Gorebyss | ✅ | ✅ | ✅ | | |
+| `relicanth` | Relicanth | ✅ | ✅ | ✅ | | |
+| `luvdisc` | Luvdisc | ✅ | ✅ | ✅ | | |
+| `bagon` | Bagon | ✅ | ✅ | ✅ | | |
+| `shelgon` | Shelgon | ✅ | ✅ | ✅ | | |
+| `salamence` | Salamence | ✅ | ✅ | ✅ | | |
+| `beldum` | Beldum | ✅ | ✅ | ✅ | | |
+| `metang` | Metang | ✅ | ✅ | ✅ | | |
+| `metagross` | Metagross | ✅ | ✅ | ✅ | | |
+| `regirock` | Regirock | ✅ | ✅ | ✅ | | |
+| `regice` | Regice | ✅ | ✅ | ✅ | | |
+| `registeel` | Registeel | ✅ | ✅ | ✅ | | |
+| `latias` | Latias | ✅ | ✅ | ✅ | | |
+| `latios` | Latios | ✅ | ✅ | ✅ | | |
+| `kyogre` | Kyogre | ✅ | ✅ | ✅ | | |
+| `groudon` | Groudon | ✅ | ✅ | ✅ | | |
+| `rayquaza` | Rayquaza | ✅ | ✅ | ✅ | | |
+| `jirachi` | Jirachi | ✅ | ✅ | ✅ | | |
+| `deoxys` | Deoxys | ✅ | ✅ | ✅ | Attack form (`deoxys_attack`)<br>Defense form (`deoxys_defense`)<br>Speedform (`deoxys_speed`)| |
