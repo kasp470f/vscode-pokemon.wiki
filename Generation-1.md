@@ -2,7 +2,7 @@
 |------------|------------|:-----:|:----:|:-----:|-------|-------|
 | `bulbasaur` | Bulbasaur | ✅ | ✅ | ✅ |  |  |
 | `ivysaur` | Ivysaur | ✅ | ✅ | ✅ |  |  |
-| `venusaur` | Venusaur | ✅ | ✅ | ✅ | Female form (`venusaur_female`) |  |
+| `venusaur`<br>`venusaur_female` | Venusaur | ✅ | ✅ | ✅ | Male and Female forms |  |
 | `charmander` | Charmander | ✅ | ✅ | ✅ |  |  |
 | `charmeleon` | Charmeleon | ✅ | ✅ | ✅ |  |  |
 | `charizard` | Charizard | ✅ | ✅ | ✅ |  |  |
