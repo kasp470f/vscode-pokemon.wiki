@@ -1,5 +1,5 @@
 | Pokémon Id | Name | Idle | Walk | Shiny | Forms | Notes |
-|------------|------|:----:|:----:|:----:|------|------|
+|------------|------|:----:|:----:|:-----:|-------|-------|
 | `chikorita` | Chikorita | ✅ | ✅ | ✅ | | |
 | `bayleef` | Bayleef | ✅ | ✅ | ✅ | | |
 | `meganium` | Meganium | ✅ | ✅ | ✅ | Female form (`meganium_female`) | |
