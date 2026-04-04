@@ -1,4 +1,8 @@
-You can customize the language used for Pokémon names. The extension supports official Pokémon languages: English (US), French, German, and Japanese.
+You can customize the language used for Pokémon names. The extension supports official Pokémon languages: 
+* English (US)
+* French
+* German
+* Japanese
 
 #### Using the Command
 
