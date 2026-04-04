@@ -1,6 +1,7 @@
 **Settings**
 * [Default Pokémon](https://github.com/kasp470f/vscode-pokemon/wiki/Default-Pokémon)
 * [Languages](https://github.com/kasp470f/vscode-pokemon/wiki/Languages)
+* [Keyboard Shortcuts](https://github.com/kasp470f/vscode-pokemon/wiki/Keyboard-Shortcuts)
 
 
 #### Pokédex
